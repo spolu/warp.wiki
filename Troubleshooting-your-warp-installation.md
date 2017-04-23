@@ -11,7 +11,7 @@ go get -u github.com/spolu/warp/client/cmd/warp
 - [Does `echo $GOPATH` return something?](#does-echo-gopath-return-something)
 - [Installation worked but I can't run `warp`?](#installtion-worked-but-i-cant-run-warp)
 
-## Does `go version` return something?
+### Does `go version` return something?
 
 If not, please install Go.
 
@@ -32,7 +32,7 @@ rm -rf /usr/local/go
 
 You can then follow the instructions from [Go's Getting Started](https://golang.org/doc/install).
 
-## Does `echo $GOPATH` return something?
+### Does `echo $GOPATH` return something?
 
 #### Setting up your `$GOPATH`
 
@@ -64,6 +64,6 @@ go get -u github.com/spolu/warp/client/cmd/warp
 
 After it succeeds, a `warp` binary should be present under `$GOPATH/bin` and you should be able to run `warp` from anywhere.
 
-## Installtion worked but I can't run `warp`?
+### Installtion worked but I can't run `warp`?
 
 This probably means that your `$GOPATH` is not properly setup. Follow the instructions in the section above: [Setting up your `$GOPATH`](#setting-up-your-gopath).
