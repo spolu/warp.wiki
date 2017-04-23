@@ -1,3 +1,6 @@
+
+# From source code
+
 - [Does `go version` return something?](#does-go-version-return-something)
 - [Does `echo $GOPATH` return something?](#does-echo-gopath-return-something)
 
@@ -21,6 +24,8 @@ You can then follow the installation instructions above.
 
 ## Does `echo $GOPATH` return something?
 
+#### Setting up your `$GOPATH`
+
 Your `$GOPATH` is the directory where Go will import projects source code and store compiled go binaries. Starting with Go 1.7.x it defaults to `~/go` but we'd recommend to set your `$GOPATH` nonetheless.
 
 If you don't have a `~/go` directory, create it with:
@@ -37,3 +42,12 @@ export PATH=$PATH:$GOBIN
 ```
 
 This will set your `$GOPATH` whenever you start a terminal and will also add `$GOPATH/bin` in your `$PATH` such that you'll be able to run all programs built and installed by Go from anywhere.
+
+Finally, you should restart your terminal and run the `warp` installation command again:
+```
+go get -u github.com/spolu/warp/client/cmd/warp
+```
+
+## Running `go get -u ...` worked but I can't run `warp`
+
+This probably means that your `$GOPATH` is not properly setup. Follow the instructions in the section above [Setting up your `$GOPATH`](#setting-up-your-gopath).
