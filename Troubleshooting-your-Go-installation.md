@@ -21,3 +21,19 @@ You can then follow the installation instructions above.
 
 ## Does `echo $GOPATH` return something?
 
+Your `$GOPATH` is the directory where Go will import projects source code and store compiled go binaries. Starting with Go 1.7.x it defaults to `~/go` but we'd recommend to set your `$GOPATH` nonetheless.
+
+If you don't have a `~/go` directory, create it with:
+```
+mkdir ~/go
+```
+
+Then edit your `.bashrc` (Linux) or `.profile` (Mac) and add the following:
+
+```
+export GOPATH=~/go
+export GOBIN=$GOPATH/bin
+export PATH=$PATH:$GOBIN
+```
+
+This will set your `$GOPATH` whenever you start a terminal and will also add `$GOPATH/bin` in your `$PATH` such that you'll be able to run all programs built and installed by Go from anywhere.
