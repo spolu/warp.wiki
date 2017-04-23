@@ -1,3 +1,6 @@
+- [Does `go version` return something?](#does-go-version-return-something)
+- [Does `echo $GOPATH` return something?](#does-echo-gopath-return-something)
+
 ## Does `go version` return something?
 
 If not, please install Go.
