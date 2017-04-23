@@ -1,9 +1,15 @@
-
 # From source code
+
+If Go is properly configured, installing `warp` should be as simple as running:
+```
+go get -u github.com/spolu/warp/client/cmd/warp
+```
+
+## Troubleshooting
 
 - [Does `go version` return something?](#does-go-version-return-something)
 - [Does `echo $GOPATH` return something?](#does-echo-gopath-return-something)
-- [Running `go get -u ...` worked but I can't run `warp`?](#running-go-get--u--worked-but-i-cant-run-warp)
+- [Running `go get -u github.com/spolu/warp/client/cmd/warp` worked but I can't run `warp`?](#running-go-get--u--worked-but-i-cant-run-warp)
 
 ## Does `go version` return something?
 
@@ -20,6 +26,7 @@ Go generally installs itself under one directory generally stored in the environ
 # Nothing other than the Go distribution is generally stored under `$GOROOT`,
 # so it's safe to delete. But you should consider saving it beforehand if you
 # have a doubt.
+
 rm -rf /usr/local/go
 ```
 
@@ -34,13 +41,15 @@ Your `$GOPATH` is the directory where Go will import projects source code and st
 If you don't have a `~/go` directory, create it with:
 ```shell
 # You can also pick another directory as $GOPATH.
+
 mkdir ~/go
 ```
 
 Then edit your `.bashrc` (Linux) or `.profile` (Mac) and add the following:
 
 ```shell
-# If you picked another directory, set it here as $GOPATH
+# If you picked another directory, set it here as $GOPATH.
+
 export GOPATH=~/go
 export GOBIN=$GOPATH/bin
 export PATH=$PATH:$GOBIN
@@ -55,6 +64,6 @@ go get -u github.com/spolu/warp/client/cmd/warp
 
 After it succeeds, a `warp` binary should be present under `$GOPATH/bin` and you should be able to run `warp` from anywhere.
 
-## Running `go get -u ...` worked but I can't run `warp`?
+## Running `go get -u github.com/spolu/warp/client/cmd/warp` worked but I can't run `warp`?
 
 This probably means that your `$GOPATH` is not properly setup. Follow the instructions in the section above [Setting up your `$GOPATH`](#setting-up-your-gopath).
