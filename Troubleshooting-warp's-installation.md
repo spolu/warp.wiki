@@ -44,7 +44,7 @@ export GOBIN=$GOPATH/bin
 export PATH=$PATH:$GOBIN
 ```
 
-This will set your `$GOPATH` whenever you start a terminal and will also add `$GOPATH/bin` in your `$PATH` such that you'll be able to run all programs built and installed by Go from anywhere.
+This will set your `$GOPATH` whenever you start a terminal and will also add `$GOPATH/bin` in your `$PATH` such that you'll be able to run all programs built and installed by Go sources from anywhere.
 
 Finally, you should restart your terminal and run the `warp` installation command again:
 ```
