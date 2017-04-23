@@ -30,7 +30,7 @@ Go generally installs itself under one directory generally stored in the environ
 rm -rf /usr/local/go
 ```
 
-You can then follow the installation instructions above.
+You can then follow the instructions from [Go's Getting Started](https://golang.org/doc/install).
 
 ## Does `echo $GOPATH` return something?
 
