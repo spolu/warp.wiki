@@ -33,12 +33,14 @@ Your `$GOPATH` is the directory where Go will import projects source code and st
 
 If you don't have a `~/go` directory, create it with:
 ```
+# You can also pick another directory as $GOPATH.
 mkdir ~/go
 ```
 
 Then edit your `.bashrc` (Linux) or `.profile` (Mac) and add the following:
 
 ```
+# If you picked another directory, set it here as $GOPATH
 export GOPATH=~/go
 export GOBIN=$GOPATH/bin
 export PATH=$PATH:$GOBIN
@@ -50,6 +52,8 @@ Finally, you should restart your terminal and run the `warp` installation comman
 ```
 go get -u github.com/spolu/warp/client/cmd/warp
 ```
+
+After it succeeds, a `warp` binary should be present under `$GOPATH/bin` and you should be able to run `warp` from anywhere.
 
 ## Running `go get -u ...` worked but I can't run `warp`?
 
