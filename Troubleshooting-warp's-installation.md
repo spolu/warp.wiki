@@ -29,7 +29,7 @@ You can then follow the installation instructions above.
 
 #### Setting up your `$GOPATH`
 
-Your `$GOPATH` is the directory where Go will import projects source code and store compiled go binaries. Starting with Go 1.7.x it defaults to `~/go` but we'd recommend to set your `$GOPATH` nonetheless.
+Your `$GOPATH` is the directory where Go will import projects source code and store compiled go binaries. Starting with Go 1.7.x it defaults to `~/go` but we recommend you to set your `$GOPATH` nonetheless.
 
 If you don't have a `~/go` directory, create it with:
 ```
