@@ -3,7 +3,7 @@
 
 - [Does `go version` return something?](#does-go-version-return-something)
 - [Does `echo $GOPATH` return something?](#does-echo-gopath-return-something)
-- [Running go get -u ... worked but I can't run warp?](#running-go-get--u--worked-but-i-cant-run-warp)
+- [Running `go get -u ...` worked but I can't run `warp`?](#running-go-get--u--worked-but-i-cant-run-warp)
 
 ## Does `go version` return something?
 
