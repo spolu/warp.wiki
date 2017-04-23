@@ -1,1 +1,1 @@
-Welcome to the `warp` wiki!
+- [Troubleshooting `warp`'s installation](/Troubleshooting-warp's-installation)
