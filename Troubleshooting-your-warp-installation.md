@@ -66,4 +66,4 @@ After it succeeds, a `warp` binary should be present under `$GOPATH/bin` and you
 
 ## Installtion worked but I can't run `warp`?
 
-This probably means that your `$GOPATH` is not properly setup. Follow the instructions in the section above [Setting up your `$GOPATH`](#setting-up-your-gopath).
+This probably means that your `$GOPATH` is not properly setup. Follow the instructions in the section above: [Setting up your `$GOPATH`](#setting-up-your-gopath).
