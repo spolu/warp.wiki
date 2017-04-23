@@ -64,6 +64,6 @@ go get -u github.com/spolu/warp/client/cmd/warp
 
 After it succeeds, a `warp` binary should be present under `$GOPATH/bin` and you should be able to run `warp` from anywhere.
 
-## Running `go get -u github.com/spolu/warp/client/cmd/warp` worked but I can't run `warp`?
+## Installtion worked but I can't run `warp`?
 
 This probably means that your `$GOPATH` is not properly setup. Follow the instructions in the section above [Setting up your `$GOPATH`](#setting-up-your-gopath).
