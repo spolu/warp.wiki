@@ -3,6 +3,7 @@
 
 - [Does `go version` return something?](#does-go-version-return-something)
 - [Does `echo $GOPATH` return something?](#does-echo-gopath-return-something)
+- [Running go get -u ... worked but I can't run warp?]()
 
 ## Does `go version` return something?
 
@@ -50,6 +51,6 @@ Finally, you should restart your terminal and run the `warp` installation comman
 go get -u github.com/spolu/warp/client/cmd/warp
 ```
 
-## Running `go get -u ...` worked but I can't run `warp`
+## Running `go get -u ...` worked but I can't run `warp`?
 
 This probably means that your `$GOPATH` is not properly setup. Follow the instructions in the section above [Setting up your `$GOPATH`](#setting-up-your-gopath).
