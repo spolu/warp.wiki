@@ -9,7 +9,7 @@ go get -u github.com/spolu/warp/client/cmd/warp
 
 - [Does `go version` return something?](#does-go-version-return-something)
 - [Does `echo $GOPATH` return something?](#does-echo-gopath-return-something)
-- [Running `go get -u github.com/spolu/warp/client/cmd/warp` worked but I can't run `warp`?](#running-go-get--u--worked-but-i-cant-run-warp)
+- [Installation worked but I can't run `warp`?](#installtion-worked-but-i-cant-run-warp)
 
 ## Does `go version` return something?
 
