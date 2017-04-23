@@ -32,14 +32,14 @@ You can then follow the installation instructions above.
 Your `$GOPATH` is the directory where Go will import projects source code and store compiled go binaries. Starting with Go 1.7.x it defaults to `~/go` but we recommend you to set your `$GOPATH` nonetheless.
 
 If you don't have a `~/go` directory, create it with:
-```
+```shell
 # You can also pick another directory as $GOPATH.
 mkdir ~/go
 ```
 
 Then edit your `.bashrc` (Linux) or `.profile` (Mac) and add the following:
 
-```
+```shell
 # If you picked another directory, set it here as $GOPATH
 export GOPATH=~/go
 export GOBIN=$GOPATH/bin
